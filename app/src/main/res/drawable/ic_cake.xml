@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Petit gâteau d'anniversaire : icône de notification et d'application -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- flamme -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M11.2,1.5h1.6v1.8h-1.6z" />
+    <!-- bougie -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M11,4h2v4h-2z" />
+    <!-- étage du haut -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M6,9h12v3h-12z" />
+    <!-- étage du bas -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M4,13h16v7h-16z" />
+    <!-- assiette -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M2,21h20v1.5h-20z" />
+</vector>
